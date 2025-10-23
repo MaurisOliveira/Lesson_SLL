@@ -67,13 +67,17 @@ int multipleFive(Node *head) {
 //===========================================================================================================================================
 /*Crie uma função em C que recebe como parâmetros duas listas simplesmente ligadas de inteiros. A função deve concatenar as duas listas em 
 uma nova lista e retornar a lista concatenada. (“amarrar” a segunda no final da primeira) (As listas originais não podem ser modificadas)*/
-void concatStruct(Node *structA, Node *structB) {
-    //Se a primeira lista estiver vazia
-    if(structA == NULL) {
-        while (structB->nextNode == NULL) {
-            insertTail(structB->value, &structA);
-            structB = structB->nextNode;
-            structA = structA->nextNode;
+Node concatStruct(Node *structA, Node *structB) {
+    Node *concatList = NULL;
+    Node *support;
+    if(structA == NULL && structB == NULL) {
+        printf("Impossível concatenar duas listas vazias.");
+    } else {
+        support = structA;
+        while (structA->nextNode == NULL) {
+            insertTail(support->value, &concatList);
+            concatList = concatList->nextNode;
+            support = support->nextNode;
         }
     }
 }

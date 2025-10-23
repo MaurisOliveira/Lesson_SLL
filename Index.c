@@ -3,7 +3,7 @@
 int main()
 {
     Node *Lista = NULL;
-    Support *Sup = NULL;
+    Node *Sup = NULL;
     // insertTail(10, &Lista);
     // insertTail(35, &Lista);
     // insertTail(50, &Lista);
@@ -20,6 +20,10 @@ int main()
     // int multipleFives = multipleFive(Lista);
     // printf("Múltiplos de 5: %d\n", multipleFives);
 
+    insertTail(10, &Sup);
+    insertTail(20, &Sup);
+    insertTail(30, &Sup);
+    
 
     return 0;
 }

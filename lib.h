@@ -13,16 +13,11 @@ typedef struct lista_int {
     struct lista_int *nextNode;
 } Node;
 //=====================================================================================================
-typedef struct support
-{
-    int value;
-    struct support *nextNode;
-}  Support;
-//=====================================================================================================
 //PROTITIPAÇÕES
 Node *newNode(int valor, Node *next);
 void insertTail(int valor, Node **head);
 void show(Node *head);
 int unpaired(Node *head);
 int multipleFive(Node *head);
+void concatStruct(Node *structA, Node *structB);
 #endif
